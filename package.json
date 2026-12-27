@@ -1,0 +1,25 @@
+{
+  "name": "testbay-open",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "exports": {
+    "./gaze": "./src/gaze.js",
+    "./tracking": "./src/tracking.js",
+    "./evaluation": "./src/evaluation.js"
+  },
+  "scripts": {
+    "start": "node src/mcp.js",
+    "demo": "node scripts/demo.js",
+    "test": "node --test test/*.test.js",
+    "check": "npm test && node scripts/review.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  }
+}
