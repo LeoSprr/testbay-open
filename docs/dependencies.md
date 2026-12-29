@@ -7,7 +7,7 @@ This source tree includes dependency metadata and integrity hashes. Installation
 | Package | Version | Declared license |
 | --- | --- | --- |
 | @hono/node-server | 2.1.8 | MIT |
-| @modelcontextprotocol/sdk | 1.32.2 | MIT |
+| @modelcontextprotocol/sdk | 1.32.3 | MIT |
 | accepts | 2.0.0 | MIT |
 | ajv | 8.20.0 | MIT |
 | ajv-formats | 3.0.1 | MIT |
